@@ -11,22 +11,22 @@ There are a lot of things **you** can help with with regard to Finamp:
   - Help us redesign some missing screens! We have some mockups to get you started, just ask around here on GitHub or on our [Discord Server](https://discord.gg/xh9SZ73jWk)!
   - Fix visual bugs or improve the UI
 - Bug Hunting
-  - [Fixing bugs](https://github.com/jmshrv/finamp/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug)
+  - [Fixing bugs](https://github.com/UnicornsOnLSD/finamp/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug)
   - Adding reproduction steps for existing bugs
   - Finding bugs
 - Translations
   - You can look at our [Weblate Project](https://hosted.weblate.org/engage/finamp/) to add missing translations
-  - You can also add descriptions (i.e., where that string appears in the app) to some older translations strings in [this file](https://github.com/jmshrv/finamp/blob/redesign/lib/l10n/app_en.arb)
+  - You can also add descriptions (i.e., where that string appears in the app) to some older translations strings in [this file](https://github.com/UnicornsOnLSD/finamp/blob/redesign/lib/l10n/app_en.arb)
 - Improving Documentation
   - User Documentation (Was there anything you struggled with at first when using Finamp? How did you solve it?)
-  - Developer Documentation (Was there anything you struggled with when contribution code to Finamp? Add your solution to [CONTRIBUTING.md](https://github.com/jmshrv/finamp/blob/redesign/CONTRIBUTING.md))
+  - Developer Documentation (Was there anything you struggled with when contribution code to Finamp? Add your solution to [CONTRIBUTING.md](https://github.com/UnicornsOnLSD/finamp/blob/redesign/CONTRIBUTING.md))
 - Improving the codebase
   - Optimizations (eg. Finamp currently consumes a lot of battery)
   - Documentation
   - Clean up
 - Support
   - Help other people on our [Discord Server](https://discord.gg/xh9SZ73jWk)
-  - Give feedback on [Pull Requests](https://github.com/jmshrv/finamp/pulls)
+  - Give feedback on [Pull Requests](https://github.com/UnicornsOnLSD/finamp/pulls)
 - Spread the word and get your friends to contribute :D
 
 If you like Finamp but don't want to contribute for any reason, you can also contribute [to Jellyfin directly](https://github.com/jellyfin/jellyfin) or to upstream libraries which Finamp uses ([`just_audio`](https://github.com/ryanheise/just_audio), [`background_downloader`](https://github.com/781flyingdutchman/background_downloader/), etc.).  
@@ -36,8 +36,8 @@ Finamp can't exists without maintained and stable libraries :)
 ### What to do?
 
 There's still a lot left over from our latest "Finamplify" Hackathon!
-Take a look at the [Finamplify Project Board](https://github.com/users/jmshrv/projects/5) or even the full [Redesign Project Board](https://github.com/users/jmshrv/projects/2) (the latter is slightly outdated).  
-You can find an overview of (hopefully) easy to tackle issues [here on GitHub](https://github.com/jmshrv/finamp/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22easy%20fix%22%20no%3Aassignee). For some of those prior programming experience is definitely helpful.
+Take a look at the [Finamplify Project Board](https://github.com/users/UnicornsOnLSD/projects/5) or even the full [Redesign Project Board](https://github.com/users/UnicornsOnLSD/projects/2) (the latter is slightly outdated).  
+You can find an overview of (hopefully) easy to tackle issues [here on GitHub](https://github.com/UnicornsOnLSD/finamp/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22easy%20fix%22%20no%3Aassignee). For some of those prior programming experience is definitely helpful.
 
 Specifically, here a short list of long awaited features:
 
@@ -52,7 +52,7 @@ Specifically, here a short list of long awaited features:
 >[!Important]
 > **Make sure to check out the `redesign` branch (`git checkout redesign`)! This is where all development happens at the moment!**
 
-Start by reading the ["Setting up a Development Environment" section](https://github.com/jmshrv/finamp/blob/redesign/CONTRIBUTING.md#setting-up-a-development-environment) in our contribution guidelines.  
+Start by reading the ["Setting up a Development Environment" section](https://github.com/UnicornsOnLSD/finamp/blob/redesign/CONTRIBUTING.md#setting-up-a-development-environment) in our contribution guidelines.  
 Then, once flutter is working, you can simply do `flutter run`!
 Any changes you do to the code can be applied via hot-reload by pressing `r` in the terminal. There are also first-party Flute integrations for many editors and IDEs.
 
@@ -63,7 +63,7 @@ If you have any questions, just reach out to us on GitHub or [Discord](https://d
 ## Redesign Beta
 
 We're currently in the process of redesigning Finamp to transform it into a modern, beautiful, and feature-rich music player made specifically for Jellyfin.  
-You can join the beta on [Google Play](https://play.google.com/store/apps/details?id=com.unicornsonlsd.finamp) and [Apple TestFlight](https://testflight.apple.com/join/UqHTQTSs), or download the latest beta APK from the [releases page](https://github.com/jmshrv/finamp/releases).  
+You can join the beta on [Google Play](https://play.google.com/store/apps/details?id=com.unicornsonlsd.finamp) and [Apple TestFlight](https://testflight.apple.com/join/UqHTQTSs), or download the latest beta APK from the [releases page](https://github.com/UnicornsOnLSD/finamp/releases).  
 Please note that the beta is still work-in-progress, so the UI and functionality might be inconsistent or incomplete, and is not final. However, the beta is **fully functional and should be stable** enough for daily use.
 
 ---
@@ -103,7 +103,7 @@ Some of its features include:
 </div>
 
 <sup>Note: The F-Droid release may take a day or two to get updates because [F-Droid only builds once a day](https://www.f-droid.org/en/docs/FAQ_-_App_Developers/#ive-published-a-new-release-why-is-it-not-in-the-repository).</sup>  
-The app is also available as an APK from the [releases page](https://github.com/jmshrv/finamp/releases).
+The app is also available as an APK from the [releases page](https://github.com/UnicornsOnLSD/finamp/releases).
 
 The SHA-256 fingerprint of Finamp's signing certificate is `20:61:C5:C9:28:9C:00:02:08:81:B7:E5:33:4D:93:A0:2D:FA:4B:E9:80:AF:20:C0:5D:B4:E5:29:C8:DA:5B:54`. Google Play releases and provided APKs will be signed with this certificate. F-Droid releases will be signed with F-Droid's own signing certificates.
 
@@ -126,7 +126,7 @@ Finamp should support all formats supported by Jellyfin. Some more advanced form
 
 ##### Does Finamp support Android Auto / Apple CarPlay?
 
-Theoretically, but not yet. There is [an issue for this](https://github.com/jmshrv/finamp/issues/24) that contains a proof of concept for Android Auto in there, but it hasn't been tested yet. Maybe you could help out!
+Theoretically, but not yet. There is [an issue for this](https://github.com/UnicornsOnLSD/finamp/issues/24) that contains a proof of concept for Android Auto in there, but it hasn't been tested yet. Maybe you could help out!
 
 ##### Is Finamp legal?
 
@@ -136,7 +136,7 @@ Yes. Finamp is a *tool* that lets you interface with a Jellyfin server. Finamp d
 
 ##### I'm having trouble with Finamp, where can I find help?
 
-If you're experiencing software bugs or other issues with Finamp, be sure to take a look at [Finamp's issue tracker](https://github.com/jmshrv/finamp/issues), especially the pinned issues at the top of the page. If you can't find anything related to your specific problem, please create a new issue (you will need a GitHub account).
+If you're experiencing software bugs or other issues with Finamp, be sure to take a look at [Finamp's issue tracker](https://github.com/UnicornsOnLSD/finamp/issues), especially the pinned issues at the top of the page. If you can't find anything related to your specific problem, please create a new issue (you will need a GitHub account).
 
 ## Contributing
 
@@ -160,7 +160,7 @@ This app is still a work in progress, and has some bugs/issues that haven't been
 ## Planned Features
 
 - Improved Android Auto / Apple CarPlay support
-- Full redesign, adding more features and a home screen. See [this issue](https://github.com/jmshrv/finamp/issues/220) for more info
+- Full redesign, adding more features and a home screen. See [this issue](https://github.com/UnicornsOnLSD/finamp/issues/220) for more info
 - Better playlist editing
 - Multiple users/servers
 - More customization options
@@ -169,7 +169,7 @@ This app is still a work in progress, and has some bugs/issues that haven't been
 
 | | |
 |:-------------------------:|:-------------------------:|
-|<img src=<https://raw.githubusercontent.com/jmshrv/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png>> | <img src=<https://raw.githubusercontent.com/jmshrv/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png>>
-| <img src=<https://raw.githubusercontent.com/jmshrv/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png>> | <img src=<https://raw.githubusercontent.com/jmshrv/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png>> |
+|<img src=<https://raw.githubusercontent.com/UnicornsOnLSD/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png>> | <img src=<https://raw.githubusercontent.com/UnicornsOnLSD/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png>>
+| <img src=<https://raw.githubusercontent.com/UnicornsOnLSD/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png>> | <img src=<https://raw.githubusercontent.com/UnicornsOnLSD/finamp/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png>> |
 
 Name source: <https://www.reddit.com/r/jellyfin/comments/hjxshn/jellyamp_crossplatform_desktop_music_player/fwqs5i0/>
